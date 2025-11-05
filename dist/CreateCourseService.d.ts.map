@@ -1,0 +1,1 @@
+{"version":3,"file":"CreateCourseService.d.ts","sourceRoot":"","sources":["../src/CreateCourseService.ts"],"names":[],"mappings":"AAKA,UAAU,MAAM;IAChB,IAAI,EAAE,MAAM,CAAC;IACZ,QAAQ,CAAC,EAAC,MAAM,CAAC;IAChB,QAAQ,EAAE,MAAM,CAAC;CAClB;AAED,cAAM,mBAAmB;IAMvB,MAAM,CAAC,OAAO,CAAC,EAAE,IAAI,EAAE,QAAY,EAAE,QAAQ,EAAC,EAAE,MAAM;CAGvD;AAED,eAAe,mBAAmB,CAAA"}

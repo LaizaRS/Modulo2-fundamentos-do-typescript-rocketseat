@@ -1,0 +1,17 @@
+{
+  "name": "aulatypecript",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "tsx src/server.ts"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "@types/express": "^5.0.5"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "tsx": "^4.0.0"
+  }
+}
